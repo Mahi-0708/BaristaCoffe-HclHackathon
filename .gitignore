@@ -1,0 +1,28 @@
+# Backend ignores
+coffee-shop-backend/target/
+coffee-shop-backend/.mvn/
+coffee-shop-backend/mvnw
+coffee-shop-backend/mvnw.cmd
+
+# Frontend ignores
+coffee-shop-frontend/node_modules/
+coffee-shop-frontend/build/
+coffee-shop-frontend/.env.local
+coffee-shop-frontend/.env.development.local
+coffee-shop-frontend/.env.test.local
+coffee-shop-frontend/.env.production.local
+coffee-shop-frontend/npm-debug.log*
+coffee-shop-frontend/yarn-debug.log*
+coffee-shop-frontend/yarn-error.log*
+
+# IDE and Project ignores
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+Thumbs.db
+
+# Docker ignores handled via .dockerignore but good to keep here too
+*.log
